@@ -1,13 +1,13 @@
 const baseEndpoint = 'https://api.github.com';
 const usersEndpoint = `${baseEndpoint}/users`;
-const $name = document.querySelector('#name'); 
-const $blog = document.querySelector('#blog');
+const $name = document.querySelector('.name'); 
+const $blog = document.querySelector('.blog');
 const $location = document.querySelector('.location');
-//se corrigen los ID y nombres de const
+//se corrigen los nombres de la clase y nombres de const
 
-function displayUser(username) {
-  $n.textContent = 'cargando...';
-  // const response =  await fetch(`${usersEndpoint}/${username}`); 
+async function displayUser(username) {//se agrega el async porque es funcion asíncrona
+  $name.textContent = 'cargando...'; //se corrige el nombre de la variable
+  const response =  await fetch(`${usersEndpoint}/${username}`); 
   console.log(data);
   $n.textContent = '${data.name}';
   $b.textContent = '${data.blog}';
